@@ -2,3 +2,8 @@
 ids.db
 cic_ids.csv
 __pycache__/
+models/
+.venv/
+*egg-info/
+graphify-out/
+logs/
